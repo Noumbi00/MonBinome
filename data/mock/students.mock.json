@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mock-0001",
+    "name": "Alice Kamdem",
+    "firstName": "Alice",
+    "group": 1,
+    "matricule": "24G0001",
+    "email": "alice.kamdem@exemple.cm",
+    "phone": "+237690000001",
+    "hasDriveData": true
+  },
+  {
+    "id": "mock-0002",
+    "name": "Brice Ngo",
+    "firstName": "Brice",
+    "group": 1,
+    "matricule": "24G0002",
+    "email": "brice.ngo@exemple.cm",
+    "phone": "+237690000002",
+    "hasDriveData": true
+  },
+  {
+    "id": "mock-0003",
+    "name": "Claire Fotso",
+    "firstName": "Claire",
+    "group": 2,
+    "matricule": "24G0003",
+    "email": "claire.fotso@exemple.cm",
+    "phone": "+237690000003",
+    "hasDriveData": true
+  },
+  {
+    "id": "mock-0004",
+    "name": "David Tchatchoua",
+    "firstName": "David",
+    "group": 2,
+    "matricule": "24G0004",
+    "email": "david.tchatchoua@exemple.cm",
+    "phone": null,
+    "hasDriveData": true
+  },
+  {
+    "id": "mock-0005",
+    "name": "Emma Biya",
+    "firstName": "Emma",
+    "group": 3,
+    "matricule": "24G0005",
+    "email": "emma.biya@exemple.cm",
+    "phone": "+237690000005",
+    "hasDriveData": true
+  },
+  {
+    "id": "mock-0006",
+    "name": "Fabrice Mballa",
+    "firstName": "Fabrice",
+    "group": 3,
+    "matricule": "24G0006",
+    "email": null,
+    "phone": null,
+    "hasDriveData": false
+  },
+  {
+    "id": "mock-0017",
+    "name": "Solo Test",
+    "firstName": "Solo",
+    "group": 17,
+    "matricule": "24G0017",
+    "email": null,
+    "phone": null,
+    "hasDriveData": false
+  }
+]

@@ -1,0 +1,12 @@
+# Ignore build artifacts, secrets and dependencies
+# NOTE: data/private/ is intentionally NOT ignored here so Vercel CLI uploads it
+# server-side (while .gitignore still keeps it out of Git!).
+node_modules
+.next
+out
+.env
+.env*.local
+.git
+*.log
+lancer-site.bat
+README.md

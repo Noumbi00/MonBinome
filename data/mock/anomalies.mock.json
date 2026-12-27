@@ -1,0 +1,24 @@
+{
+  "multiGroup": [
+    {
+      "name": "Étudiant Exemple Doublon",
+      "groups": ["Groupe 12", "Groupe 34"],
+      "kind": "deux_groupes"
+    }
+  ],
+  "groupAndNone": [],
+  "incompleteGroups": [
+    {
+      "group": 17,
+      "members": ["Solo Test"]
+    }
+  ],
+  "noGroup": ["Étudiant Sans Groupe Test"],
+  "stats": {
+    "totalStudents": 7,
+    "totalGroups": 4,
+    "completePairs": 3,
+    "missingPhoneCount": 3,
+    "missingMatriculeCount": 0
+  }
+}
